@@ -1,0 +1,4 @@
+<resources>
+    <string name="google_maps_key" templateMergeStrategy="preserve"
+        translatable="false">AIzaSyAER7D-uvYpBOG3wZjz9z3AeGulqAci-OU</string>
+</resources>

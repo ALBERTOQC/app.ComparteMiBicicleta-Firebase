@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_calendar">
+
+    <fragment
+        android:id="@+id/nav_calendar"
+        android:name="es.albertqc.tarea5_albertoquismondo_sharemybike.FirstFragment"
+        android:label="@string/first_fragment_label"
+        tools:layout="@layout/fragment_first">
+        <action
+            android:id="@+id/action_nav_calendar_to_itemFragment"
+            app:destination="@id/itemFragment" />
+        <action
+            android:id="@+id/action_nav_calendar_to_bikesMap"
+            app:destination="@id/bikesMap" />
+    </fragment>
+    <fragment
+        android:id="@+id/itemFragment"
+        android:name="es.albertqc.tarea5_albertoquismondo_sharemybike.BikeFragment"
+        android:label="fragment_item_list"
+        tools:layout="@layout/fragment_bike" />
+    <fragment
+        android:id="@+id/bikesMap"
+        android:name="es.albertqc.tarea5_albertoquismondo_sharemybike.BikesMap"
+        android:label="fragment_bikes_map"
+        tools:layout="@layout/fragment_bikes_map" />
+
+</navigation>

@@ -1,0 +1,64 @@
+{
+  "project_info": {
+    "project_number": "1067026001192",
+    "firebase_url": "https://tarea5-albertoquismondo-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "tarea5-albertoquismondo",
+    "storage_bucket": "tarea5-albertoquismondo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067026001192:android:40286dc6d3b5719a86b41d",
+        "android_client_info": {
+          "package_name": "es.albertqc.tarea5_albertoquismondo_sharemybike"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1067026001192-4cog8dj5iimkici2vatllpebq8jif9in.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.albertqc.tarea5_albertoquismondo_sharemybike",
+            "certificate_hash": "9b9520e80159316d50433b873e78fa7f8af57ef6"
+          }
+        },
+        {
+          "client_id": "1067026001192-c92gsetd6pv4d0q74sn3vko55bimu8eh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.albertqc.tarea5_albertoquismondo_sharemybike",
+            "certificate_hash": "b27822d1fbd892741d0b3c807cdf382af7d9ed75"
+          }
+        },
+        {
+          "client_id": "1067026001192-r9b7oothcpr5p0rfpi2g71hd274rsjod.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.albertqc.tarea5_albertoquismondo_sharemybike",
+            "certificate_hash": "fef1450d765df2cf93288011f1fa298bf7050cb7"
+          }
+        },
+        {
+          "client_id": "1067026001192-rj8llv70ehf403deu1j7qdb9rs9l47j4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFQtD1W6CK6rldEOPr5zffpv0BsBiDUmg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1067026001192-4omooi1jt7bso3rbp4ikt3idhc04soe2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
